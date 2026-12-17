@@ -1,9 +1,6 @@
 <h1 align="left">Olá, sou Júlia Rodrigues :carousel_horse: </h1> 
 
-Estudante de Ciência da Computação na Unesp (7º semestre).
-
-- Aprendendo Vue.js
-- Aprendendo Quantum ML
+Formada em Ciência da Computação na UNESP.
 
 <div>
   <a href="https://github.com/juliarmn">
